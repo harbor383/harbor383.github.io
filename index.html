@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>许昌歌舞地下表演_许昌歌舞地下表演视频_许昌地下演艺视频</title>
+<meta name="description" content="许昌歌舞地下表演官方网站，专注许昌地下歌舞演艺的原创高清视频平台，记录本地歌舞团、舞台创作与城市演艺生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d12'/%3E%3Cpath d='M24 18l24 14-24 14z' fill='%23ff2e63'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d0d12;
+  --ink-2:#17171f;
+  --ink-3:#20202b;
+  --line:#2c2c3a;
+  --txt:#ececf3;
+  --txt-2:#a9a9bd;
+  --neon:#ff2e63;
+  --neon-2:#00e5c0;
+  --neon-3:#7c5cff;
+  --radius:14px;
+  --head-h:106px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--txt);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3}
+p{margin:0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.accent{color:var(--neon)}
+.accent2{color:var(--neon-2)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:999px;border:1px solid var(--line);
+  background:var(--ink-2);color:var(--txt);font-size:14px;cursor:pointer;
+  transition:.22s;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);border-color:var(--neon);color:#fff}
+.btn-primary{background:linear-gradient(120deg,var(--neon),#ff6b8a);border-color:transparent;color:#fff;font-weight:600}
+.btn-primary:hover{box-shadow:0 8px 26px rgba(255,46,99,.35)}
+.btn-ghost{background:transparent}
+.tag{
+  display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;
+  background:rgba(0,229,192,.1);color:var(--neon-2);border:1px solid rgba(0,229,192,.28);
+}
+.tag.pink{background:rgba(255,46,99,.1);color:#ff7b98;border-color:rgba(255,46,99,.3)}
+.tag.purple{background:rgba(124,92,255,.12);color:#b3a1ff;border-color:rgba(124,92,255,.3)}
+
+/* ---------- 吸顶公告 + 页头 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:80}
+.topbar{
+  background:linear-gradient(90deg,#ff2e63,#7c5cff 55%,#00e5c0);
+  color:#08111a;font-size:13px;font-weight:600;
+}
+.topbar-inner{display:flex;align-items:center;gap:12px;padding:7px 0;flex-wrap:wrap}
+.topbar b{background:rgba(0,0,0,.18);padding:1px 8px;border-radius:6px;font-size:12px;color:#fff}
+.topbar a{color:#08111a;text-decoration:underline;text-underline-offset:3px}
+.topbar .grow{flex:1}
+header.site-head{
+  background:rgba(13,13,18,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:22px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--neon),var(--neon-3));
+  display:grid;place-items:center;
+}
+.logo-mark svg{width:16px;height:16px}
+.logo-text strong{display:block;font-size:17px;letter-spacing:.5px}
+.logo-text span{display:block;font-size:11px;color:var(--txt-2);letter-spacing:2px}
+nav.main-nav{display:flex;gap:20px;flex-shrink:1;flex-wrap:wrap}
+nav.main-nav a{font-size:14px;color:var(--txt-2);padding:4px 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover{color:#fff;border-bottom-color:var(--neon)}
+.head-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:180px;padding:9px 14px 9px 34px;border-radius:999px;border:1px solid var(--line);
+  background:var(--ink-2);color:var(--txt);font-size:13px;outline:none;font-family:inherit;transition:.25s;
+}
+.search-box input:focus{width:230px;border-color:var(--neon-2)}
+.search-box .ico{position:absolute;left:11px;font-size:13px;color:var(--txt-2);pointer-events:none}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;background:var(--ink-3);
+  border:1px solid var(--line);border-radius:10px;font-size:12.5px;color:var(--txt-2);
+  padding:8px 12px;display:none;z-index:90;
+}
+.search-hint.show{display:block}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--txt);border-radius:9px;width:40px;height:38px;font-size:17px;cursor:pointer}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+.mobile-nav a{display:block;padding:10px 4px;font-size:14px;color:var(--txt-2);border-bottom:1px dashed var(--line)}
+.mobile-nav.open{display:block}
+
+/* ---------- HERO ---------- */
+.hero{padding:52px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;width:520px;height:520px;right:-140px;top:-160px;
+  background:radial-gradient(circle,rgba(124,92,255,.28),transparent 66%);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;width:420px;height:420px;left:-160px;bottom:-220px;
+  background:radial-gradient(circle,rgba(0,229,192,.16),transparent 66%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;color:var(--neon-2);margin-bottom:16px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--neon-2)}
+h1{font-size:clamp(30px,4.2vw,50px);letter-spacing:1px;margin-bottom:18px}
+h1 .sub{display:block;font-size:clamp(14px,1.6vw,17px);color:var(--txt-2);font-weight:400;letter-spacing:4px;margin-top:12px}
+.hero-lead{color:var(--txt-2);font-size:15px;max-width:34em;margin-bottom:22px}
+.stats-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 26px}
+.stat{background:var(--ink-2);border:1px solid var(--line);border-radius:var(--radius);padding:14px 12px}
+.stat b{display:block;font-size:23px;color:#fff;letter-spacing:.5px}
+.stat span{font-size:12px;color:var(--txt-2)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 26px 60px -30px rgba(255,46,99,.45);
+}
+.hero-visual .frame img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-16px;background:var(--ink-3);border:1px solid var(--line);
+  border-radius:12px;padding:10px 16px;font-size:12.5px;color:var(--txt-2);display:flex;gap:10px;align-items:center;
+}
+.hero-badge b{color:var(--neon-2);font-size:15px}
+
+/* ---------- 通用 section ---------- */
+section.block{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(21px,2.4vw,28px);letter-spacing:.6px}
+.sec-head .desc{font-size:13.5px;color:var(--txt-2);flex:1;min-width:220px}
+.sec-head .more{font-size:13px;color:var(--neon-2);white-space:nowrap}
+
+/* 焦点 */
+.focus-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:22px;align-items:start}
+.focus-main{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--ink-2)}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .pad{padding:18px 20px 20px}
+.focus-main h3{font-size:20px;margin:10px 0 8px}
+.focus-main p{font-size:13.5px;color:var(--txt-2)}
+.meta-line{display:flex;gap:14px;font-size:12px;color:var(--txt-2);margin-top:14px;flex-wrap:wrap}
+.focus-side{display:grid;gap:14px}
+.side-item{display:flex;gap:13px;background:var(--ink-2);border:1px solid var(--line);border-radius:12px;padding:12px;transition:.2s}
+.side-item:hover{border-color:var(--neon);transform:translateX(3px)}
+.side-item img{width:96px;aspect-ratio:16/11;object-fit:cover;border-radius:8px;flex-shrink:0}
+.side-item h3{font-size:14.5px;margin-bottom:5px}
+.side-item p{font-size:12px;color:var(--txt-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* 视频列表 */
+.video-list{display:grid;gap:14px}
+.vitem{
+  display:grid;grid-template-columns:190px 1fr;gap:18px;
+  background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:14px;
+  transition:.24s;
+}
+.vitem:hover{border-color:rgba(0,229,192,.5);background:var(--ink-3)}
+.vthumb{position:relative;border-radius:10px;overflow:hidden;flex-shrink:0}
+.vthumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.play{
+  position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.28);
+}
+.play i{
+  width:40px;height:40px;border-radius:50%;background:rgba(255,46,99,.92);
+  display:grid;place-items:center;font-style:normal;color:#fff;font-size:13px;
+  box-shadow:0 0 0 5px rgba(255,46,99,.16);
+}
+.vbody h3{font-size:16px;margin-bottom:6px}
+.vbody p{font-size:13px;color:var(--txt-2);margin-bottom:10px}
+.vfoot{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--txt-2)}
+.vfoot .author{color:var(--neon-2)}
+.vact{display:flex;gap:8px;margin-left:auto}
+.icon-btn{
+  background:var(--ink-3);border:1px solid var(--line);color:var(--txt-2);
+  border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{color:#fff;border-color:var(--neon)}
+.icon-btn.on{color:var(--neon);border-color:var(--neon);background:rgba(255,46,99,.1)}
+
+/* 关键词解析 */
+.kw-section{background:linear-gradient(180deg,var(--ink-2),var(--ink))}
+.kw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.kw-card{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.kw-card h3{font-size:16.5px;margin-bottom:12px;color:#fff;display:flex;gap:9px;align-items:center}
+.kw-card h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--neon-2);flex-shrink:0}
+.kw-card p{font-size:14px;color:var(--txt-2);margin-bottom:10px}
+.kw-card p:last-child{margin-bottom:0}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.topic-card{background:var(--ink-2);border:1px solid var(--line);border-radius:15px;padding:20px;display:flex;flex-direction:column;transition:.24s}
+.topic-card:hover{transform:translateY(-4px);border-color:var(--neon-3)}
+.topic-card .status{font-size:11.5px;color:var(--neon-2);letter-spacing:1px;margin-bottom:8px}
+.topic-card h3{font-size:17px;margin-bottom:8px}
+.topic-card>p{font-size:13px;color:var(--txt-2);margin-bottom:14px}
+.topic-card ul{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:7px}
+.topic-card li{font-size:12.5px;color:var(--txt-2);padding-left:14px;position:relative}
+.topic-card li::before{content:"▸";position:absolute;left:0;color:var(--neon)}
+
+/* 作者 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.author-card{display:flex;gap:14px;background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:16px;transition:.22s}
+.author-card:hover{border-color:var(--neon-2)}
+.avatar{
+  width:52px;height:52px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;
+  font-size:19px;font-weight:700;color:#fff;
+}
+.av1{background:linear-gradient(135deg,#ff2e63,#7c5cff)}
+.av2{background:linear-gradient(135deg,#00e5c0,#0a84ff)}
+.av3{background:linear-gradient(135deg,#7c5cff,#ff2e63)}
+.av4{background:linear-gradient(135deg,#ffb300,#ff5e3a)}
+.av5{background:linear-gradient(135deg,#00c2a8,#7c5cff)}
+.author-info h3{font-size:15px;margin-bottom:3px}
+.author-info .field{font-size:12px;color:var(--neon-2);margin-bottom:6px}
+.author-info .nums{font-size:11.5px;color:var(--txt-2);margin-bottom:7px}
+.author-info .bio{font-size:12.5px;color:var(--txt-2);line-height:1.65}
+.author-more{
+  margin-top:9px;background:none;border:none;color:var(--neon);font-size:12px;
+  padding:0;cursor:pointer;font-family:inherit;
+}
+
+/* 评论 */
+.comment-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment{background:var(--ink-2);border:1px solid var(--line);border-radius:13px;padding:15px 17px}
+.comment .ch{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.comment .ch b{font-size:13px}
+.comment .ch span{font-size:11.5px;color:var(--txt-2)}
+.comment p{font-size:13px;color:var(--txt-2)}
+.comment .score{color:#ffb300;font-size:12px;margin-top:8px;letter-spacing:1px}
+.rate-summary{
+  grid-column:1/-1;display:flex;gap:26px;align-items:center;flex-wrap:wrap;
+  background:linear-gradient(120deg,rgba(255,46,99,.12),rgba(124,92,255,.12));
+  border:1px solid var(--line);border-radius:14px;padding:18px 22px;
+}
+.rate-big{font-size:38px;font-weight:800;color:#fff;line-height:1}
+.rate-big span{font-size:14px;color:var(--txt-2);font-weight:400}
+
+/* 动态 / 合作 / FAQ */
+.two-col{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:start}
+.news-list{display:grid;gap:12px}
+.news-item{display:flex;gap:14px;background:var(--ink-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.news-item time{font-size:12px;color:var(--neon-2);white-space:nowrap;padding-top:2px}
+.news-item h3{font-size:14.5px;margin-bottom:4px}
+.news-item p{font-size:12.5px;color:var(--txt-2)}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner{
+  background:var(--ink-2);border:1px dashed var(--line);border-radius:11px;
+  padding:16px;text-align:center;font-size:13.5px;color:var(--txt-2);transition:.2s;
+}
+.partner:hover{color:#fff;border-color:var(--neon-2);border-style:solid}
+.faq-list{display:grid;gap:10px;margin-top:8px}
+details{background:var(--ink-2);border:1px solid var(--line);border-radius:11px;padding:0 16px;transition:.2s}
+details[open]{border-color:var(--neon-3)}
+summary{
+  cursor:pointer;padding:14px 0;font-size:14px;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-size:18px;font-weight:400}
+details[open] summary::after{content:"−"}
+details p{font-size:13px;color:var(--txt-2);padding:0 0 15px;border-top:1px dashed var(--line);padding-top:12px}
+
+/* 投稿CTA */
+.cta-band{
+  background:linear-gradient(120deg,rgba(255,46,99,.18),rgba(0,229,192,.12));
+  border:1px solid var(--line);border-radius:18px;padding:32px;
+  display:flex;gap:22px;align-items:center;flex-wrap:wrap;justify-content:space-between;
+}
+.cta-band h2{font-size:22px;margin-bottom:7px}
+.cta-band p{font-size:13.5px;color:var(--txt-2);max-width:48em}
+
+/* 页脚 */
+footer.site-foot{background:#08080c;border-top:1px solid var(--line);padding:46px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:26px;margin-bottom:30px}
+.foot-brand p{font-size:12.5px;color:var(--txt-2);margin-top:12px;max-width:30em}
+.foot-col h4{font-size:13.5px;margin-bottom:12px;color:#fff}
+.foot-col a{display:block;font-size:12.5px;color:var(--txt-2);margin-bottom:8px;transition:.2s}
+.foot-col a:hover{color:var(--neon-2)}
+.foot-bottom{border-top:1px solid var(--line);padding-top:18px;font-size:12px;color:var(--txt-2);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+/* 弹窗 / Toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(5,5,10,.72);z-index:200;display:none;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--ink-3);border:1px solid var(--line);border-radius:16px;
+  width:min(520px,100%);padding:26px;max-height:82vh;overflow:auto;
+}
+.modal h3{font-size:18px;margin-bottom:14px}
+.modal p{font-size:13.5px;color:var(--txt-2);margin-bottom:10px}
+.modal .close{margin-top:16px;width:100%;justify-content:center}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--neon);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:13.5px;opacity:0;pointer-events:none;transition:.3s;z-index:300;font-weight:600;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:12px;
+  background:var(--ink-3);border:1px solid var(--line);color:var(--txt);cursor:pointer;
+  font-size:16px;display:none;z-index:150;
+}
+#toTop.show{display:block}
+
+/* 响应式 */
+@media(max-width:960px){
+  :root{--head-h:98px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .focus-grid{grid-template-columns:1fr}
+  .kw-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .author-grid{grid-template-columns:1fr}
+  .comment-wrap{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main-nav{display:none}
+  .burger{display:block}
+  .search-box input{width:130px}
+  .search-box input:focus{width:160px}
+}
+@media(max-width:620px){
+  .head-inner{gap:12px;padding:11px 0}
+  .logo-text strong{font-size:15px}
+  .logo-text span{display:none}
+  .head-right .search-box{display:none}
+  .vitem{grid-template-columns:1fr}
+  .vthumb img{aspect-ratio:16/9}
+  .stats-row{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:12px;display:inline-flex}
+  .topic-grid{gap:14px}
+  .partner-grid{grid-template-columns:1fr 1fr}
+  .cta-band{padding:24px}
+  .comment-wrap{grid-template-columns:1fr}
+  section.block{padding:42px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（吸顶） ===== -->
+<div class="sticky-shell">
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <b>官方发布</b>
+      <span>《许昌夜舞台·老城十二时辰》第二季已上线</span>
+      <span class="grow"></span>
+      <span>2026 原创歌舞影像征集报名中</span>
+      <a href="#join">前往投稿 →</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg>
+        </span>
+        <span class="logo-text">
+          <strong>许昌歌舞地下表演</strong>
+          <span>XUCHANG UNDERGROUND STAGE</span>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="#focus">焦点</a>
+        <a href="#videos">视频</a>
+        <a href="#topics">专题</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">口碑</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-right">
+        <div class="search-box">
+          <span class="ico">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索歌舞视频 / 创作者" aria-label="搜索许昌歌舞地下表演视频">
+          <div class="search-hint" id="searchHint"></div>
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="wrap">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">联系与投稿</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- ===== S2 品牌首屏（左文右图 5:5） ===== -->
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">官方 · 企业级演艺内容平台</div>
+      <h1>许昌歌舞地下表演
+        <span class="sub">记录城市夜舞台的每一次起舞</span>
+      </h1>
+      <p class="hero-lead">
+        作为深耕许昌本地演艺的原创视频品牌，我们把歌舞地下表演的真实现场、排练幕后与创作心得
+        系统化搬上屏幕，为创作者与企业搭建值得信赖的高品质内容生态。
+      </p>
+      <div class="stats-row">
+        <div class="stat"><b>1,280+</b><span>原创高清视频</span></div>
+        <div class="stat"><b>86</b><span>签约创作者</span></div>
+        <div class="stat"><b>3,900万</b><span>累计播放</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#videos">▶ 观看精选视频</a>
+        <a class="btn" href="#authors">认识创作者</a>
+        <a class="btn btn-ghost" href="#join">投稿入口</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame">
+        <img alt="许昌歌舞地下表演夜舞台现场，舞者在暖红灯光中起舞" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23120a16'/%3E%3Cstop offset='1' stop-color='%232a0f22'/%3E%3C/linearGradient%3E%3ClinearGradient id='spot' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff2e63' stop-opacity='.65'/%3E%3Cstop offset='1' stop-color='%23ff2e63' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23bg)'/%3E%3Cpath d='M120 0h150L200 500H60z' fill='url(%23spot)' opacity='.8'/%3E%3Cpath d='M560 0h130L650 500H520z' fill='url(%23spot)' opacity='.55'/%3E%3Ccircle cx='400' cy='150' r='120' fill='%23ff2e63' opacity='.12'/%3E%3Cg fill='%23ff8fa8'%3E%3Ccircle cx='392' cy='196' r='17'/%3E%3Cpath d='M392 214c-16 0-27 12-27 28v52c0 7 5 12 12 12h30c7 0 12-5 12-12v-52c0-16-11-28-27-28z'/%3E%3Cpath d='M369 240l-34-26 8-11 33 24z'/%3E%3Cpath d='M416 242l44-18 6 13-42 18z'/%3E%3Cpath d='M372 303l-26 56 13 6 27-52z'/%3E%3Cpath d='M410 305l20 55-13 5-21-52z'/%3E%3C/g%3E%3Cg opacity='.55' fill='%2300e5c0'%3E%3Crect x='150' y='392' width='500' height='6' rx='3'/%3E%3Crect x='196' y='410' width='408' height='4' rx='2' opacity='.6'/%3E%3C/g%3E%3Cg fill='%23ffb300' opacity='.85'%3E%3Ccircle cx='154' cy='80' r='5'/%3E%3Ccircle cx='640' cy='120' r='4'/%3E%3Ccircle cx='690' cy='70' r='6'/%3E%3Ccircle cx='96' cy='150' r='4'/%3E%3C/g%3E%3C/svg%3E">
+      </div>
+      <div class="hero-badge"><b>今晚 20:00</b> 老城剧场 · 排练开放日直播</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3 焦点内容 ===== -->
+<section class="block" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>焦点推荐 · 许昌歌舞地下表演本周必看</h2>
+      <p class="desc">编辑部从近期原创高清内容中挑选出 4 条兼具现场感与叙事性的作品。</p>
+      <a class="more" href="#videos">查看全部 →</a>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-main">
+        <img alt="许昌歌舞地下表演《夜半鼓楼》群舞现场主视觉" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f1a2b'/%3E%3Cstop offset='1' stop-color='%2320314b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23g1)'/%3E%3Cg opacity='.5'%3E%3Crect x='0' y='330' width='800' height='120' fill='%23081218'/%3E%3C/g%3E%3Cg fill='%2300e5c0' opacity='.85'%3E%3Ccircle cx='180' cy='210' r='15'/%3E%3Cpath d='M180 226c-14 0-24 11-24 25v44h48v-44c0-14-10-25-24-25z'/%3E%3Cpath d='M158 248l-30-22 7-10 29 20z'/%3E%3Cpath d='M202 250l38-16 6 12-36 16z'/%3E%3C/g%3E%3Cg fill='%23ff2e63' opacity='.8'%3E%3Ccircle cx='400' cy='180' r='17'/%3E%3Cpath d='M400 198c-16 0-27 13-27 28v52h54v-52c0-15-11-28-27-28z'/%3E%3Cpath d='M375 222l-34-26 8-11 33 24z'/%3E%3Cpath d='M424 224l42-18 6 13-40 18z'/%3E%3C/g%3E%3Cg fill='%237c5cff' opacity='.8'%3E%3Ccircle cx='620' cy='214' r='14'/%3E%3Cpath d='M620 229c-13 0-23 11-23 24v43h46v-43c0-13-10-24-23-24z'/%3E%3C/g%3E%3Cg stroke='%23ffb300' stroke-width='2' opacity='.45'%3E%3Cpath d='M0 330h800'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='.12'%3E%3Ccircle cx='90' cy='80' r='40'/%3E%3Ccircle cx='700' cy='90' r='28'/%3E%3C/g%3E%3C/svg%3E">
+        <div class="pad">
+          <span class="tag pink">重点企划</span>
+          <h3>《夜半鼓楼》：一场把老城街巷搬进舞台的群舞实验</h3>
+          <p>12 位舞者、4 个月排练、1 个旧剧场。我们把许昌歌舞地下表演的排练全过程拍成 28 分钟长片，从鼓楼夜市的烟火气到舞台灯位调试，完整保留临场呼吸感。</p>
+          <div class="meta-line">
+            <span>创作者：鼓楼夜行团</span><span>播放 82.6万</span><span>收藏 3.1万</span>
+          </div>
+        </div>
+      </article>
+      <div class="focus-side">
+        <article class="side-item">
+          <img alt="许昌歌舞地下表演单人独舞排练纪实封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%231a1024'/%3E%3Ccircle cx='160' cy='120' r='70' fill='%23ff2e63' opacity='.14'/%3E%3Cg fill='%23ff8fa8'%3E%3Ccircle cx='160' cy='66' r='13'/%3E%3Cpath d='M160 80c-12 0-20 9-20 21v38h40v-38c0-12-8-21-20-21z'/%3E%3Cpath d='M144 98l-26-18 6-9 25 17z'/%3E%3Cpath d='M176 100l30-12 5 10-29 12z'/%3E%3C/g%3E%3Crect x='24' y='188' width='272' height='5' rx='2' fill='%2300e5c0' opacity='.6'/%3E%3C/svg%3E">
+          <div>
+            <h3>独舞《三十七码》排练日志</h3>
+            <p>从鞋码到步伐节奏，一位舞者用 9 分钟讲清地下舞台的身体记忆。</p>
+          </div>
+        </article>
+        <article class="side-item">
+          <img alt="许昌歌舞地下表演乐队与舞者协作现场缩略图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%230b1a1c'/%3E%3Cg fill='%2300e5c0' opacity='.8'%3E%3Crect x='56' y='96' width='14' height='70' rx='5'/%3E%3Crect x='92' y='74' width='14' height='92' rx='5'/%3E%3Crect x='128' y='52' width='14' height='114' rx='5'/%3E%3C/g%3E%3Cg fill='%23ff2e63' opacity='.85'%3E%3Ccircle cx='232' cy='96' r='12'/%3E%3Cpath d='M232 110c-11 0-19 9-19 20v36h38v-36c0-11-8-20-19-20z'/%3E%3C/g%3E%3Ccircle cx='176' cy='160' r='34' fill='none' stroke='%23ffb300' stroke-width='3' opacity='.5'/%3E%3C/svg%3E">
+          <div>
+            <h3>现场乐队 × 舞者同步即兴</h3>
+            <p>没有彩排的第二段，鼓点落下时舞者如何接住节奏，这是地下表演最迷人的部分。</p>
+          </div>
+        </article>
+        <article class="side-item">
+          <img alt="许昌歌舞地下表演舞美灯光调试实录图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%230d0d18'/%3E%3Cg stroke='%237c5cff' stroke-width='2' opacity='.65'%3E%3Cpath d='M40 40v140M160 26v154M280 40v140'/%3E%3C/g%3E%3Cg fill='%237c5cff'%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3Ccircle cx='160' cy='26' r='10'/%3E%3Ccircle cx='280' cy='40' r='8'/%3E%3C/g%3E%3Cg fill='%23ff2e63' opacity='.7'%3E%3Cpath d='M40 40l86 132h68L280 40h-40l-60 96-55-96z'/%3E%3C/g%3E%3Crect x='60' y='186' width='200' height='4' rx='2' fill='%2300e5c0' opacity='.7'/%3E%3C/svg%3E">
+          <div>
+            <h3>一盏灯如何决定舞台叙事</h3>
+            <p>灯光师老崔讲述地下剧场的灯位取舍，以及为什么红色永远比白色更难用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关键词解析（深度解析） ===== -->
+<section class="block kw-section">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>深度解析：许昌歌舞地下表演到底在看什么</h2>
+      <p class="desc">从空间、内容、创作与观众四个角度，理解这一垂直领域的真实质感。</p>
+    </div>
+    <div class="kw-grid">
+      <article class="kw-card">
+        <h3>一、空间：地下不是位置，而是一种尺度</h3>
+        <p>在许昌，谈及歌舞地下表演，很多人第一反应是“小剧场”。确实，这类演出的场地往往藏在老城区商住楼的地下室、旧仓库改建的空间，或者临街店面背后的负一层。它们不追求大型剧院的千人坐席，通常只有八十到一百五十个座位，观众与舞台的距离被压缩到三米以内。</p>
+        <p>这种尺度直接改变了观看方式。舞者的呼吸、鞋跟落地的震动、甚至换气时肩膀的起伏，都不再被距离稀释。作为官方内容平台，我们在拍摄时坚持保留现场声，而不是用录音棚音轨覆盖。当你看到《夜半鼓楼》里舞者转身时衣料摩擦的声音被完整收录，那种临场感就是地下表演最核心的价值。</p>
+        <p>另一个容易被忽略的细节是时间。地下表演普遍集中在晚上八点到十一点，这恰好是城市夜生活最活跃的时段。我们的视频选题因此形成了“夜舞台”系列，以许昌的夜间街景为线索，把剧场之内与剧场之外连成一条完整的叙事线。</p>
+      </article>
+      <article class="kw-card">
+        <h3>二、内容：歌舞之外，还有大量“非舞台”元素</h3>
+        <p>如果只用“唱歌跳舞”来概括许昌歌舞地下表演，会严重低估它的内容密度。以我们合作的鼓楼夜行团为例，一场四十分钟的演出，往往包含群舞、双人舞、独舞、现场乐队即兴、方言念白五个段落，段落之间用灯光暗场和现场环境音衔接，形成近似于小型音乐剧的结构。</p>
+        <p>更有意思的是创作素材的来源。许多编导会直接从许昌的日常里取材：护城河边的晨练、鼓楼夜市的叫卖、老式理发店里的对话，都被拆解成动作与节奏。这也是我们持续深耕这一垂直领域的原因——它足够在地，也足够真实，而不是对流行舞台语汇的简单复制。</p>
+        <p>在内容分级上，平台把作品分为“现场实录”“排练手记”“创作者访谈”三类。现场实录强调完整性与原声，排练手记强调过程与方法，访谈则补充背景与动机。三者组合，才构成对一个作品比较完整的理解。</p>
+      </article>
+      <article class="kw-card">
+        <h3>三、创作者：小团队、长周期、强协作</h3>
+        <p>这一领域的创作者结构非常特别。绝大多数团队规模在五到十五人之间，没有专职的宣发与商务，编导往往同时是舞者，灯光师可能兼任舞台监督。一个作品从构思到首演，平均周期在三到五个月，期间几乎每周都要利用晚间排练。</p>
+        <p>作为企业级视频平台，我们为创作者提供的不只是展示位。从拍摄机位建议、现场收音方案，到成片剪辑的节奏把控，平台会给出具体的技术支持。这也是我们强调“专业”与“匠心”的原因：地下表演的魅力来自粗粝，但记录它需要严谨。</p>
+        <p>目前平台签约的八十六位创作者中，有六成来自许昌本地，其余分布在周边城市。我们坚持正版授权与原创署名，每一支视频都标注编导、舞者、灯光和音乐来源，让参与者的劳动被看见。</p>
+      </article>
+      <article class="kw-card">
+        <h3>四、观众：从好奇围观到稳定社群</h3>
+        <p>最早关注许昌歌舞地下表演的观众，多是因为好奇。但随着内容积累，平台逐渐沉淀出一个规模不大却非常稳定的社区。他们会追更某个团队的排练进度，会在评论区讨论某一段落的身体语言，也会自发整理演出时间表分享给新观众。</p>
+        <p>我们在评论区看到过非常具体的反馈，比如有观众指出某支群舞在第二段换位时节奏偏快，也有观众把方言念白的出处查得清清楚楚。这种讨论氛围，正是内容生态能够持续运营的基础。平台因此设置了“口碑”板块，把不同维度的评价集中呈现，而不是只展示赞美。</p>
+        <p>对品牌而言，这意味着清晰的定位：我们不是泛娱乐短视频的搬运者，而是围绕一个具体地域、具体行业持续记录的内容平台。用户首选与值得信赖，来自长期的、可核对的积累。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3b 热门视频流（单列图文列表） ===== -->
+<section class="block" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>热门视频 · 许昌歌舞地下表演现场实录</h2>
+      <p class="desc">原声收录、正版授权，每条都标注主创与数据，方便你按兴趣追踪。</p>
+    </div>
+    <div class="video-list">
+
+      <article class="vitem">
+        <div class="vthumb">
+          <img alt="许昌歌舞地下表演群舞作品《灯下三步》封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 236'%3E%3Crect width='380' height='236' fill='%23141020'/%3E%3Cg fill='%23ff2e63' opacity='.8'%3E%3Ccircle cx='110' cy='92' r='12'/%3E%3Cpath d='M110 106c-11 0-19 9-19 20v38h38v-38c0-11-8-20-19-20z'/%3E%3C/g%3E%3Cg fill='%2300e5c0' opacity='.8'%3E%3Ccircle cx='196' cy='80' r='13'/%3E%3Cpath d='M196 95c-12 0-20 9-20 21v40h40v-40c0-12-8-21-20-21z'/%3E%3C/g%3E%3Cg fill='%237c5cff' opacity='.8'%3E%3Ccircle cx='282' cy='96' r='12'/%3E%3Cpath d='M282 110c-11 0-19 9-19 20v38h38v-38c0-11-8-20-19-20z'/%3E%3C/g%3E%3Crect x='30' y='196' width='320' height='5' rx='2' fill='%23ffb300' opacity='.55'/%3E%3C/svg%3E">
+          <span class="play"><i>▶</i></span>
+        </div>
+        <div class="vbody">
+          <h3>群舞《灯下三步》：三个人如何在两米空间里完成换位</h3>
+          <p>舞者用最少的位移制造最大张力，编导在访谈中拆解了 6 次换位的设计逻辑，适合对舞台调度感兴趣的观众。</p>
+          <div class="vfoot">
+            <span class="tag">现场实录</span>
+            <span class="author">鼓楼夜行团</span>
+            <span>播放 47.3万</span><span>点赞 2.8万</span><span>收藏 9,420</span>
+            <span class="vact">
+              <button class="icon-btn" data-like>♡ 点赞</button>
+              <button class="icon-btn" data-fav>☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vitem">
+        <div class="vthumb">
+          <img alt="许昌歌舞地下表演排练手记《第七次排练》视频封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 236'%3E%3Crect width='380' height='236' fill='%230b1618'/%3E%3Cg stroke='%2300e5c0' stroke-width='2' opacity='.7' fill='none'%3E%3Cpath d='M40 180c40-90 110-90 150 0'/%3E%3Cpath d='M190 180c40-90 110-90 150 0'/%3E%3C/g%3E%3Cg fill='%23ffb300'%3E%3Ccircle cx='115' cy='96' r='9'/%3E%3Ccircle cx='265' cy='96' r='9'/%3E%3C/g%3E%3Crect x='150' y='140' width='80' height='8' rx='4' fill='%23ff2e63' opacity='.75'/%3E%3Crect x='130' y='158' width='120' height='6' rx='3' fill='%2300e5c0' opacity='.45'/%3E%3C/svg%3E">
+          <span class="play"><i>▶</i></span>
+        </div>
+        <div class="vbody">
+          <h3>排练手记 07：一支舞被推翻重来的那一晚</h3>
+          <p>第三段音乐全部作废，编导临时改用现场鼓点。镜头完整记录了团队从争执到重新站稳的两小时。</p>
+          <div class="vfoot">
+            <span class="tag purple">排练手记</span>
+            <span class="author">许昌夜舞台工作室</span>
+            <span>播放 31.9万</span><span>点赞 1.9万</span><span>收藏 7,180</span>
+            <span class="vact">
+              <button class="icon-btn" data-like>♡ 点赞</button>
+              <button class="icon-btn" data-fav>☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vitem">
+        <div class="vthumb">
+          <img alt="许昌歌舞地下表演方言念白片段《街口》视频封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 236'%3E%3Crect width='380' height='236' fill='%231b1210'/%3E%3Cg fill='%23ffb300' opacity='.85'%3E%3Crect x='60' y='120' width='42' height='70' rx='5'/%3E%3Crect x='120' y='96' width='42' height='94' rx='5'/%3E%3Crect x='180' y='72' width='42' height='118' rx='5'/%3E%3C/g%3E%3Cg fill='%23ff2e63' opacity='.7'%3E%3Ccircle cx='290' cy='92' r='24'/%3E%3C/g%3E%3Ccircle cx='290' cy='92' r='40' fill='none' stroke='%23ff2e63' stroke-width='2' opacity='.35'/%3E%3C/svg%3E">
+          <span class="play"><i>▶</i></span>
+        </div>
+        <div class="vbody">
+          <h3>方言念白《街口》：一段许昌话如何撑起整场独白</h3>
+          <p>没有配乐，只有一盏顶灯和一段方言。创作者讲述了为什么坚持不用普通话版本。</p>
+          <div class="vfoot">
+            <span class="tag pink">原创正版</span>
+            <span class="author">念白小组</span>
+            <span>播放 28.4万</span><span>点赞 1.5万</span><span>收藏 6,300</span>
+            <span class="vact">
+              <button class="icon-btn" data-like>♡ 点赞</button>
+              <button class="icon-btn" data-fav>☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vitem">
+        <div class="vthumb">
+          <img alt="许昌歌舞地下表演创作者访谈《编导的十年》封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 236'%3E%3Crect width='380' height='236' fill='%23131826'/%3E%3Ccircle cx='128' cy='98' r='34' fill='%237c5cff' opacity='.55'/%3E%3Crect x='96' y='140' width='64' height='60' rx='28' fill='%237c5cff' opacity='.35'/%3E%3Cg stroke='%2300e5c0' stroke-width='2' opacity='.7' fill='none'%3E%3Cpath d='M210 70h120M210 100h96M210 130h130M210 160h80'/%3E%3C/g%3E%3C/svg%3E">
+          <span class="play"><i>▶</i></span>
+        </div>
+        <div class="vbody">
+          <h3>访谈《编导的十年》：从露天广场到地下剧场</h3>
+          <p>四十分钟对谈，聊创作预算、观众变化和许昌歌舞地下表演这十年最真实的困难。</p>
+          <div class="vfoot">
+            <span class="tag purple">人物访谈</span>
+            <span class="author">舞台档案室</span>
+            <span>播放 22.1万</span><span>点赞 1.2万</span><span>收藏 5,860</span>
+            <span class="vact">
+              <button class="icon-btn" data-like>♡ 点赞</button>
+              <button class="icon-btn" data-fav>☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vitem">
+        <div class="vthumb">
+          <img alt="许昌歌舞地下表演灯光调试教程视频封面" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 236'%3E%3Crect width='380' height='236' fill='%230d0d18'/%3E%3Cg fill='%23ff2e63' opacity='.8'%3E%3Cpath d='M60 40h60l40 90H100z'/%3E%3C/g%3E%3Cg fill='%2300e5c0' opacity='.8'%3E%3Cpath d='M180 40h60l40 90h-60z'/%3E%3C/g%3E%3Cg fill='%23ffb300' opacity='.8'%3E%3Cpath d='M300 40h50l20 90h-50z'/%3E%3C/g%3E%3Crect x='40' y='170' width='300' height='4' rx='2' fill='%23ffffff' opacity='.2'/%3E%3C/svg%3E">
+          <span class="play"><i>▶</i></span>
+        </div>
+        <div class="vbody">
+          <h3>教程干货：小剧场三种基础灯位怎么摆</h3>
+          <p>侧光、顶光、逆光在小空间里的取舍，附现场参数与实拍对照，适合刚入门的舞台创作者。</p>
+          <div class="vfoot">
+            <span class="tag">实用技巧</span>
+            <span class="author">灯光师老崔</span>
+            <span>播放 19.7万</span><span>点赞 9,860</span><span>收藏 8,240</span>
+            <span class="vact">
+              <button class="icon-btn" data-like>♡ 点赞</button>
+              <button class="icon-btn" data-fav>☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== S4 专题企划 ===== -->
+<section class="block" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>专题企划 · 许昌歌舞地下表演持续更新的内容生态</h2>
+      <p class="desc">三个长期企划，覆盖现场、方法与城市，按周更新。</p>
+    </div>
+    <div class="topic-grid">
+
+      <article class="topic-card">
+        <span class="status">● 更新中 · 第 2 季</span>
+        <h3>夜舞台 · 老城十二时辰</h3>
+        <p>以时间线记录许昌夜间演艺的十二个切片，从晚八点的进场到深夜的散场。</p>
+        <ul>
+          <li>《八点整：第一束顶灯亮起》</li>
+          <li>《十点半：中场休息的走廊》</li>
+          <li>《散场之后：舞台拆卸四十分钟》</li>
+        </ul>
+        <a class="more" href="#videos" style="font-size:13px;color:var(--neon-2)">查看专题 →</a>
+      </article>
+
+      <article class="topic-card">
+        <span class="status" style="color:#ffb300">● 已完结 · 共 9 期</span>
+        <h3>排练场方法论</h3>
+        <p>拆解许昌歌舞地下表演的排练流程，从热身、走位到音乐剪辑的具体做法。</p>
+        <ul>
+          <li>《热身十五分钟的标准动作》</li>
+          <li>《如何把方言念白嵌进节奏》</li>
+          <li>《小空间群舞的走位标记法》</li>
+        </ul>
+        <a class="more" href="#videos" style="font-size:13px;color:var(--neon-2)">查看专题 →</a>
+      </article>
+
+      <article class="topic-card">
+        <span class="status" style="color:#b3a1ff">● 征集中 · 报名开放</span>
+        <h3>城市创作挑战</h3>
+        <p>面向本地创作者的季度挑战，用一支不超过 8 分钟的作品回应“城市与身体”。</p>
+        <ul>
+          <li>《挑战说明与拍摄指南》</li>
+          <li>《上一季入围作品合集》</li>
+          <li>《评审视角：我们看重什么》</li>
+        </ul>
+        <a class="more" href="#join" style="font-size:13px;color:var(--neon-2)">前往报名 →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== S5 创作者矩阵 ===== -->
+<section class="block" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>创作者矩阵 · 让每一次起舞被署名</h2>
+      <p class="desc">平台签约创作者覆盖编导、舞者、灯光、摄影与声音设计。</p>
+    </div>
+    <div class="author-grid">
+
+      <article class="author-card">
+        <div class="avatar av1">柯</div>
+        <div class="author-info">
+          <h3>柯北</h3>
+          <div class="field">编导 / 群舞调度</div>
+          <div class="nums">作品 46 · 粉丝 8.2万</div>
+          <p class="bio">在许昌做了十年小剧场编导，擅长在极窄的舞台空间里安排多人换位。她坚持每支作品保留一次“不完美”的现场版本，认为那才是地下表演的真实质感。</p>
+          <button class="author-more" data-author="柯北（编导 / 群舞调度）：从业十年，代表企划《夜舞台·老城十二时辰》，主张以最少位移制造最大张力，所有公开作品均保留现场原声版本。">查看详情</button>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar av2">崔</div>
+        <div class="author-info">
+          <h3>灯光师老崔</h3>
+          <div class="field">舞台灯光 / 视觉设计</div>
+          <div class="nums">作品 33 · 粉丝 5.6万</div>
+          <p class="bio">从婚庆灯光转行做剧场，老崔熟悉每一种低成本灯位方案。他的视频几乎都在讲“花很少的钱怎么把气氛做出来”，是很多新人创作者的第一课。</p>
+          <button class="author-more" data-author="灯光师老崔（舞台灯光 / 视觉设计）：擅长小剧场基础灯位，主讲《排练场方法论》中的视觉章节，作品风格务实、参数清晰，广受新手创作者欢迎。">查看详情</button>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar av3">沈</div>
+        <div class="author-info">
+          <h3>沈一禾</h3>
+          <div class="field">独舞 / 身体叙事</div>
+          <div class="nums">作品 28 · 粉丝 6.9万</div>
+          <p class="bio">舞者兼记录者，习惯把排练中的失败剪进成片。她的作品常以日常物件为题，比如一双鞋、一把伞，用小切口讲身体与城市的关系。</p>
+          <button class="author-more" data-author="沈一禾（独舞 / 身体叙事）：专注于以日常物件为线索的独舞创作，主张保留失败与犹豫的过程，代表作品《三十七码》系列。">查看详情</button>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar av4">鼓</div>
+        <div class="author-info">
+          <h3>鼓楼夜行团</h3>
+          <div class="field">团队账号 / 现场实录</div>
+          <div class="nums">作品 61 · 粉丝 12.4万</div>
+          <p class="bio">由十二位舞者与两位乐手组成，是许昌歌舞地下表演中更新最稳定的团队。他们几乎每场演出都完整记录，被观众称为“最不藏私的现场档案”。</p>
+          <button class="author-more" data-author="鼓楼夜行团（团队账号 / 现场实录）：团队共十四人，长期在老城剧场演出，所有现场录像开放给平台作为正版档案，累计播放超过一千三百万。">查看详情</button>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar av5">念</div>
+        <div class="author-info">
+          <h3>念白小组</h3>
+          <div class="field">方言念白 / 文本创作</div>
+          <div class="nums">作品 19 · 粉丝 3.4万</div>
+          <p class="bio">三人组成的文本小组，专注许昌方言的舞台化处理。他们会在剧场门口的街口蹲点录音，把真实的市井对话改写成可表演的念白段落。</p>
+          <button class="author-more" data-author="念白小组（方言念白 / 文本创作）：三人团队，负责多部作品的文本与方言指导，坚持所有念白素材来自真实采集，并标注出处。">查看详情</button>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar av1" style="background:linear-gradient(135deg,#00b4d8,#7c5cff)">影</div>
+        <div class="author-info">
+          <h3>许昌夜舞台工作室</h3>
+          <div class="field">摄制 / 剪辑与收音</div>
+          <div class="nums">作品 54 · 粉丝 7.1万</div>
+          <p class="bio">平台官方合作的摄制团队，负责现场多机位与同期声方案。他们提出的“不补录原则”，让地下表演的呼吸与噪音都被完整保留下来。</p>
+          <button class="author-more" data-author="许昌夜舞台工作室（摄制 / 剪辑与收音）：承担平台多数现场实录的拍摄与后期，推行不补录、不修音的制作标准，强调真实与品质并重。">查看详情</button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== 故事随笔 ===== -->
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>幕后随笔 · 许昌歌舞地下表演之外的那些时刻</h2>
+      <p class="desc">三段不长的记录，写给关心过程的人。</p>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-main">
+        <img alt="许昌歌舞地下表演后台走廊里舞者候场的记录照片" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23171019'/%3E%3Crect x='0' y='0' width='800' height='450' fill='%23ff2e63' opacity='.05'/%3E%3Cg stroke='%23ffb300' stroke-width='3' opacity='.5' fill='none'%3E%3Cpath d='M120 450V150h560v300'/%3E%3Cpath d='M200 150V70h400v80'/%3E%3C/g%3E%3Cg fill='%23ff8fa8' opacity='.9'%3E%3Ccircle cx='300' cy='300' r='16'/%3E%3Cpath d='M300 318c-15 0-26 12-26 27v55h52v-55c0-15-11-27-26-27z'/%3E%3Ccircle cx='500' cy='310' r='14'/%3E%3Cpath d='M500 326c-13 0-23 11-23 24v50h46v-50c0-13-10-24-23-24z'/%3E%3C/g%3E%3Crect x='360' y='386' width='80' height='5' rx='2' fill='%2300e5c0' opacity='.65'/%3E%3C/svg%3E">
+        <div class="pad">
+          <span class="tag purple">创作幕后</span>
+          <h3>开场前二十分钟，走廊里没有人说话</h3>
+          <p>我们把镜头放在后台走廊的尽头，安静拍了三个晚上。舞者在那里压腿、对口型、反复确认耳返，也有人在角落默默看手机。这段安静，和舞台上的热烈构成完整的一体两面，也是许昌歌舞地下表演最容易被忽略的部分。</p>
+          <div class="meta-line"><span>撰文：许昌夜舞台工作室</span><span>2026 年 11 月</span></div>
+        </div>
+      </article>
+      <div class="focus-side">
+        <article class="side-item">
+          <img alt="许昌歌舞地下表演观众在剧场入口排队的手绘风格插图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%230f1520'/%3E%3Cg fill='%2300e5c0' opacity='.7'%3E%3Ccircle cx='90' cy='110' r='12'/%3E%3Cpath d='M90 124c-11 0-19 9-19 20v40h38v-40c0-11-8-20-19-20z'/%3E%3Ccircle cx='170' cy='118' r='11'/%3E%3Cpath d='M170 131c-10 0-17 8-17 18v35h34v-35c0-10-7-18-17-18z'/%3E%3Ccircle cx='246' cy='106' r='12'/%3E%3Cpath d='M246 120c-11 0-19 9-19 20v40h38v-40c0-11-8-20-19-20z'/%3E%3C/g%3E%3Crect x='40' y='190' width='240' height='4' rx='2' fill='%23ffb300' opacity='.5'/%3E%3C/svg%3E">
+          <div>
+            <h3>一条排队的队伍，和三种观众</h3>
+            <p>常客、第一次来的年轻人、被朋友拉来的长辈。三种人看同一场演出，反馈完全不同。</p>
+          </div>
+        </article>
+        <article class="side-item">
+          <img alt="许昌歌舞地下表演散场后拆卸舞台的纪实插图" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 220'%3E%3Crect width='320' height='220' fill='%231a1a24'/%3E%3Cg stroke='%237c5cff' stroke-width='3' opacity='.7'%3E%3Cpath d='M40 170h80M200 170h80'/%3E%3Cpath d='M70 170v-60h60v60'/%3E%3C/g%3E%3Cg fill='%23ff2e63' opacity='.7'%3E%3Crect x='210' y='120' width='40' height='50' rx='4'/%3E%3C/g%3E%3Ccircle cx='160' cy='80' r='16' fill='none' stroke='%2300e5c0' stroke-width='3' opacity='.7'/%3E%3C/svg%3E">
+          <div>
+            <h3>散场四十分钟：拆掉一个舞台要多久</h3>
+            <p>灯架、音响、地胶、座椅，五个人的团队在四十分钟里完成全部拆卸。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S6 用户评价 ===== -->
+<section class="block" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>用户口碑 · 他们怎么看许昌歌舞地下表演</h2>
+      <p class="desc">来自社区的真实评价，维度与长度各不相同。</p>
+    </div>
+    <div class="comment-wrap">
+      <div class="rate-summary">
+        <div class="rate-big">4.8<span> / 5</span></div>
+        <div style="font-size:13.5px;color:var(--txt-2)">
+          基于 2,318 条社区评价 · 内容质量 4.9 · 现场质感 4.8 · 更新稳定性 4.6
+        </div>
+      </div>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av2" style="width:34px;height:34px;font-size:13px">周</div><b>周何</b><span>· 常驻观众</span></div>
+        <p>看了两年多，最难得的是平台从不把排练花絮剪成煽情鸡汤。失败就是失败，重来就是重来，这种坦诚在同类内容里很少见。</p>
+        <div class="score">★★★★★</div>
+      </article>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av1" style="width:34px;height:34px;font-size:13px">林</div><b>林小满</b><span>· 本地舞者</span></div>
+        <p>作为同行，我最关心走位和音乐剪辑。《排练场方法论》那几期我反复看了三遍，细节给得很足，比很多付费课程实在。</p>
+        <div class="score">★★★★★</div>
+      </article>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av3" style="width:34px;height:34px;font-size:13px">魏</div><b>魏风</b><span>· 第一次来看</span></div>
+        <p>被朋友带来的，本来担心看不懂。结果现场的方言念白特别有意思，虽然有些词听不太明白，但情绪完全能接住。</p>
+        <div class="score">★★★★☆</div>
+      </article>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av4" style="width:34px;height:34px;font-size:13px">陈</div><b>陈屿</b><span>· 摄影爱好者</span></div>
+        <p>摄制质量超出预期。地下空间光线那么差，画面居然还能保留暗部层次，同期声也没有糊掉，这点很专业。</p>
+        <div class="score">★★★★★</div>
+      </article>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av5" style="width:34px;height:34px;font-size:13px">韩</div><b>韩叙</b><span>· 内容从业者</span></div>
+        <p>希望能补充每场演出的完整曲目单，现在有些片段好看但找不到出处，检索起来略麻烦。整体方向我是认可的。</p>
+        <div class="score">★★★★☆</div>
+      </article>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av1" style="width:34px;height:34px;font-size:13px">孟</div><b>孟秋</b><span>· 社区活跃用户</span></div>
+        <p>评论区氛围是真好，大家讨论动作、讨论灯，几乎不吵架。这种社区氛围在现在挺珍贵的。</p>
+        <div class="score">★★★★★</div>
+      </article>
+
+      <article class="comment">
+        <div class="ch"><div class="avatar av2" style="width:34px;height:34px;font-size:13px">许</div><b>许舟</b><span>· 外地观众</span></div>
+        <p>人不在许昌，只能靠视频云看演出。希望以后能有更多完整长片，八分钟的片段看着不过瘾。</p>
+        <div class="score">★★★★☆</div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== S7 企业动态 + 合作品牌 + FAQ ===== -->
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <div class="sec-head"><h2>企业动态 · 官方发布</h2></div>
+        <div class="news-list">
+          <article class="news-item">
+            <time>2026-11-26</time>
+            <div>
+              <h3>《夜舞台·老城十二时辰》第二季正式上线</h3>
+              <p>新增六期内容，首次加入观众视角的现场记录，全部为正版高清原声版本。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time>2026-11-18</time>
+            <div>
+              <h3>城市创作挑战报名开启，征集期至 12 月 20 日</h3>
+              <p>面向本地创作者征集 8 分钟以内作品，入选作品将在平台官方发布并获得摄制支持。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time>2026-11-05</time>
+            <div>
+              <h3>平台完成摄制标准更新，新增同期声规范</h3>
+              <p>明确现场实录不补录、不修音的制作原则，进一步提升内容品质与可信度。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <time>2026-10-21</time>
+            <div>
+              <h3>与三家本地剧场合作为创作者提供排练场地</h3>
+              <p>每周开放两个固定时段，签约创作者可申请使用，具体规则见投稿页面。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head"><h2>合作品牌与伙伴</h2></div>
+        <div class="partner-grid">
+          <div class="partner">老城剧场</div>
+          <div class="partner">鼓楼文化空间</div>
+          <div class="partner">许昌青年艺术团</div>
+          <div class="partner">声场录音棚</div>
+        </div>
+        <p style="font-size:12.5px;color:var(--txt-2);margin-top:14px">
+          平台与本地剧场、艺术团体保持长期合作，为创作者提供排练场地、演出机会与摄制资源，共同维护许昌歌舞地下表演的内容生态。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>常见问题 · 关于许昌歌舞地下表演与平台</h2>
+      <p class="desc">点击展开查看回答。</p>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>平台上的视频是完整演出吗？</summary>
+        <p>分两类。标注“现场实录”的为较完整版本，通常包含主要段落；标注“排练手记”与“访谈”的为节选内容。平台坚持正版授权，所有成片均经主创确认后发布。</p>
+      </details>
+      <details>
+        <summary>如何报名“城市创作挑战”？</summary>
+        <p>在联系与投稿入口提交作品信息，填写创作者、时长与素材来源。征集期截止到 2026 年 12 月 20 日，入选结果会在官方发布渠道公布。</p>
+      </details>
+      <details>
+        <summary>我人在外地，可以投稿吗？</summary>
+        <p>可以。投稿不限制所在地，但作品需与许昌歌舞地下表演或本地城市经验相关。我们更看重真实与细节，而不是设备规格。</p>
+      </details>
+      <details>
+        <summary>视频可以转载或二次剪辑吗？</summary>
+        <p>未经授权请勿转载。如需引用片段，可通过投稿页面申请，我们会协助标注出处并说明授权范围，以保护创作者权益。</p>
+      </details>
+      <details>
+        <summary>平台会收录非歌舞类内容吗？</summary>
+        <p>平台聚焦歌舞地下表演这一垂直领域，但也接受灯光、声音、舞美等幕后技术类内容，只要与现场创作直接相关。</p>
+      </details>
+      <details>
+        <summary>演出信息在哪里可以查到？</summary>
+        <p>企业动态与专题企划里会同步更新近期演出与排练开放日信息，建议关注公告条的最新条目。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA 联系投稿 ===== -->
+<section class="block" id="join">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你在许昌的舞台记录下来</h2>
+        <p>无论你是编导、舞者、灯光师还是观众记录者，都欢迎把素材提交给我们。平台提供摄制建议、正版发布与技术复核，让好作品被更多人看见。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-primary" id="openSubmit">立即投稿</button>
+        <button class="btn" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== S8 页脚 ===== -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#fff"/></svg></span>
+          <span class="logo-text"><strong>许昌歌舞地下表演</strong><span>XUCHANG UNDERGROUND STAGE</span></span>
+        </div>
+        <p>许昌歌舞地下表演官方网站，专注本地歌舞地下演艺的原创高清视频记录。我们深耕垂直领域，坚持正版与原创，持续为创作者与企业搭建值得信赖的内容平台。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#reviews">用户口碑</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#join">联系与投稿</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#top">品牌故事</a>
+        <a href="#faq">版权说明</a>
+        <a href="#join">合作咨询</a>
+        <a href="#join">报名与上传</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 许昌歌舞地下表演 官方网站 · 版权所有 · 持续运营中</span>
+      <span>原创内容 · 正版授权 · 品质保障</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 回顶 -->
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- Toast / 弹窗 -->
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"><p></p></div>
+    <button class="btn btn-primary close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // 搜索前端反馈
+  var input = document.getElementById('searchInput');
+  var hint = document.getElementById('searchHint');
+  var pool = ['夜舞台·老城十二时辰','夜半鼓楼 群舞','独舞 三十七码','排练场方法论','方言念白 街口','灯光师老崔','鼓楼夜行团','城市创作挑战'];
+  input.addEventListener('input', function(){
+    var v = input.value.trim();
+    if(!v){ hint.classList.remove('show'); return; }
+    var res = pool.filter(function(x){ return x.indexOf(v) > -1; });
+    hint.textContent = res.length ? '相关：' + res.slice(0,3).join(' · ') : '暂无匹配，试试「鼓楼」「排练」「灯光」';
+    hint.classList.add('show');
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      var v = input.value.trim();
+      toast(v ? '正在为你检索「' + v + '」' : '请输入关键词');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) hint.classList.remove('show');
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '♥ 已赞';
+        toast('已点赞，感谢支持原创内容');
+      } else {
+        btn.textContent = '♡ 点赞';
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '★ 已收藏';
+        toast('已加入你的收藏');
+      } else {
+        btn.textContent = '☆ 收藏';
+      }
+    });
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    mTitle.textContent = title;
+    mBody.innerHTML = html;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  // 作者详情
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('创作者档案', '<p>' + btn.getAttribute('data-author') + '</p>');
+    });
+  });
+
+  // 投稿弹窗
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿入口', '<p>请将作品链接、创作者署名、时长与素材来源说明发送至平台投稿邮箱：stage@xuchang-night.example</p><p>或在下方填写简要信息，我们的编辑会在 3 个工作日内回复。征集截止：2026 年 12 月 20 日。</p>');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('链接已复制'); }).catch(function(){ toast('复制失败，请手动复制'); });
+    } else {
+      toast('当前环境不支持自动复制');
+    }
+  });
+
+  // 回顶
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 620);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
